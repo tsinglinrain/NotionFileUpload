@@ -197,3 +197,9 @@ cython_debug/
 # custom
 Backup
 Tests
+
+# 本地测试素材与 Notion 接口返回数据（含用户/页面 ID，不公开）
+/imgs/
+/videos/
+/*.json
+/examples/**/*.json
